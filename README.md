@@ -1,5 +1,7 @@
 # MotionSites Web Builder: a free Claude skill
 
+> **About this fork** (by [@maulanashalihin](https://github.com/maulanashalihin), forked from [Motionsites-AI/claude-skill](https://github.com/Motionsites-AI/claude-skill)): everything upstream is unchanged, including `LICENSE`. On top of the original 16 examples, this fork adds 21 more example prompts copied from the public free catalogue at [motionsites.ai/templates/free](https://motionsites.ai/templates/free) — each file carries its `Source:` link to its `/design/<id>` page (see the second table in `examples/INDEX.md`). All example prompts and media remain © MotionSites and are covered by the same licence terms as upstream: use them in sites you build with this skill; do not resell or redistribute them as a prompt/media collection beyond this fork's own terms. The fork exists so the [SlugPost landing skill](https://slugpost.com/public/skills/) can reference one stable, pinned copy of the full 37-design library.
+
 **Make Claude build award-level, cinematic landing pages instead of average AI layouts.**
 
 AI-built websites tend to look the same because they start from a vague idea and no real media. This skill starts from a **real, finished design** that people already love: Claude picks the one [MotionSites](https://motionsites.ai/?utm_source=github&utm_medium=claude-skill&utm_campaign=web-builder) design that best fits your brief, makes it yours (your copy, colours and media), builds it, then **looks at a screenshot and fixes what's off**.
@@ -8,7 +10,7 @@ AI-built websites tend to look the same because they start from a vague idea and
 <sub>Designs from MotionSites, the kind of pages this skill builds from. Each design in the skill is a full, detailed build prompt Claude can start from.</sub>
 
 ## What's inside
-- **16 hand-picked designs:** free MotionSites designs people are copying most right now, from a VHS-shelf portfolio and a runway lookbook to a floating-island SaaS hero and a 3D bookshop. Each has a one-line "what it is and how it feels" so Claude picks the right one fast.
+- **16 hand-picked designs (+21 more in this fork):** free MotionSites designs people are copying most right now, from a VHS-shelf portfolio and a runway lookbook to a floating-island SaaS hero and a 3D bookshop. Each has a one-line "what it is and how it feels" so Claude picks the right one fast.
 - **A media shelf:** 76 free hero background videos from [motionsites.ai/backgrounds](https://motionsites.ai/backgrounds?utm_source=github&utm_medium=claude-skill&utm_campaign=web-builder), each described by mood, plus the videos, transparent cut-outs and images the designs use. Shown on numbered contact sheets so Claude picks by eye.
 - **55+ technique recipes** with working code: seamless video loops, liquid glass, word-by-word blur headlines, mouse-scrubbed video, depth carousels, scroll stories, real 3D (Three.js) and more.
 - **Taste rules with real numbers:** type scale, tracking, spacing, colour, motion timing and copy.
